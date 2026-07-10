@@ -1,0 +1,26 @@
+{
+  "name": "goit-js-hw-04",
+  "version": "1.0.0",
+  "description": "initialize project with basic configuration",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anantoniuk/goit-js-hw-04.git"
+  },
+  "keywords": [],
+  "author": "Antoniuk Anna",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/anantoniuk/goit-js-hw-04/issues"
+  },
+  "homepage": "https://github.com/anantoniuk/goit-js-hw-04#readme",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "cowsay": "^1.6.0"
+  }
+}
